@@ -1,4 +1,4 @@
-# Planung zum Start des Projekts --> Grundlegendes
+## Planung zum Start des Projekts --> Grundlegendes
 
 **Besprechungen:** 2-3 mal wöchentlich (telefonieren oder persönlich)
 
