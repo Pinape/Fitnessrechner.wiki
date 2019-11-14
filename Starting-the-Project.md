@@ -13,5 +13,6 @@ _Scrum-Chef:_ Johannes
 * Umfang des Fitnessrechners (BMI, Kalorienbedarf usw.)
 * User-Stories in GitHub einpflegen
 * Email - Themenwechseln + Einladung zum neuen GitHub Repository
+
 _#1 Designspike: _responsive HTML Seite mit Eingabefeldern 
 _#2 Deployment: _Seite ist unter URL abrufbar
