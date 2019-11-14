@@ -14,5 +14,5 @@ _Scrum-Chef:_ Johannes
 * User-Stories in GitHub einpflegen
 * Email - Themenwechseln + Einladung zum neuen GitHub Repository
 
-1. _1 Designspike:_ responsive HTML Seite mit Eingabefeldern 
-1. _2 Deployment:_ Seite ist unter URL abrufbar
+1. _Designspike:_ responsive HTML Seite mit Eingabefeldern 
+1. _Deployment:_ Seite ist unter URL abrufbar
