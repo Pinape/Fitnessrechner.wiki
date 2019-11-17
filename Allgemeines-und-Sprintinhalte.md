@@ -3,7 +3,7 @@
 **Besprechungen:** 2-3 mal wöchentlich (telefonieren oder persönlich)
 
 **Allgemeine Aufgabenverteilung**
-* _Design:_ Zvenja + (Pina)
+* _Design:_ Svenja + (Pina)
 * _Git + Deployment:_ Lisa
 * _GitHub User-Stories / Wiki pflegen:_ Andrea
 * _Kommunikation - E-mail-Verkehr:_ Pina
