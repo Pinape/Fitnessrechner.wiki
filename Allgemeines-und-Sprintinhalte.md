@@ -1,5 +1,7 @@
 ## Planung des Projekts --> Grundlegendes, Status, etc...
 
+**URL:** http://git.lisa-okezie.de/
+
 **Besprechungen:** 2-3 mal wöchentlich (telefonieren oder persönlich)
 
 **Allgemeine Aufgabenverteilung**
