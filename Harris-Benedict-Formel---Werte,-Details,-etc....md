@@ -12,3 +12,6 @@ Körpergewicht (kg)
 Grundumsatz (kcal/Tag)
 
 ![](https://cdn.discordapp.com/attachments/475877359308898307/651111108844716053/unknown.png)
+
+Standardwerte Beispiel Mann
+![](https://cdn.discordapp.com/attachments/475877359308898307/651113654548430878/unknown.png)
