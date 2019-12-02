@@ -14,6 +14,7 @@
 ## Status
 
 Seite ist gestaltet, Dateien deployed und auf der Seite sichtbar.
+Kalorienrechner ist implementiert und funktioniert.
 
 
 ## Sprint #1 | Mi 20.11.19
