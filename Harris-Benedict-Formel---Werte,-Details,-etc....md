@@ -23,5 +23,11 @@ Grundumsatz (kcal/Tag)
 
 ### WHO - Wie sich die Formel nach Alter verändert
 
+**Frauen**
 
+![](https://cdn.discordapp.com/attachments/475877359308898307/651160890166607882/unknown.png)
+
+**Männer**
+
+![](https://cdn.discordapp.com/attachments/475877359308898307/651161114696220724/unknown.png)
 
