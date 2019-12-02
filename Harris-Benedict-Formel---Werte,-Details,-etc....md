@@ -4,6 +4,8 @@
 **Größe:** 140 cm
 **Gewicht:** 35 kg
 
+Bis zu einem Alter von 90 Jahren ist die Formel validiert, danach sind die Werte nicht mehr akkurat.
+
 ### Durchschnittliche Höhe des Grundumsatzes:
 Alter
 Körpergewicht (kg)
