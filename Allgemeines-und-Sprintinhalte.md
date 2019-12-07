@@ -30,9 +30,6 @@ Kalorienrechner ist implementiert und funktioniert.
    - Nicht auf berechnen klicken müssen, Ergebnis soll sofort erscheinen, sobald valide Werte eingegeben wurden
    - "e" als Eingabe unmöglich machen & sicher gehen, dass keine falschen Werte eingegeben werden können
 3. Code --> 
-
-
-
--          PAL-Werte nicht mehr im Markup, sondern sitting, blablabla
--          In harrison js = objekt namens pal anlegen, wo die einträge dastehen (sitting, dahinter die werte)
--          Harris js = pal an window anhängen; string aus html geben lassen und konvertieren lassen
+   - PAL-Werte nicht mehr im Markup
+      - In harrison.js = Objekt namens PAL anlegen, wo die Einträge dastehen (sitting, dahinter die werte)
+      - harris.js = PAL an Window anhängen; String aus html geben lassen und konvertieren lassen
