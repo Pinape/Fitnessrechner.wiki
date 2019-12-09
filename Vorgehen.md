@@ -12,3 +12,4 @@ Auf dieser Grundlage haben wir dann die Harris-Benedict-Formel genauer unter die
 
 Bevor wir dann mit Java-Script überhaupt angefangen haben, wurde erstmal der Grundriss, den wir uns vorgestellt haben, grob in HTML und CSS erstellt und ein Deployment-Script geschrieben. 
 
+.....
