@@ -1,1 +1,14 @@
-_
+### Anfangsphase
+
+Bevor wir überhaupt das richtige Arbeiten an dem Projekt angefangen haben, haben wir uns zunächst als Gruppe organisiert, um das untereinander besser zu regeln und jedem eine allgemeine Aufgabe zugewiesen. Johannes haben wir als Scrum-Chef gewählt, damit einer das große Ganze im Blick hat. Für das grundlegende Design sind Svenja und Katharina als Zuständige ausgesucht wurden. Um Git und das Deployment des Projekts kümmert sich Lisa, den E-Mail-Verkehr übernimmt Katharina und Andrea pflegt die User-Stories und das Wiki.
+
+Zusätzlich zu den Sprint-Reviews haben wir uns auch entschlossen Eigenständig zwischendurch kleine Call-Runden zu machen, um einfach eventuelle Fragen untereinander, Schwierigkeiten und einfach den aktuellen Stand zu besprechen.
+
+### Start des Projekts
+
+Als erstes haben wir natürlich erstmal besprochen welche Grundfunktionen wir in unserem Fitnessrechner haben wollen und haben recherchiert, was unsere Möglichkeiten so sind. Dabei sind wir auf die Harris-Benedict-Formel gestoßen, womit man seinen Grund- und Leistungsumsatz ausrechnen kann. Ideal als Fitnessrechner. Dazu haben wir noch einen Wasserbedarfsrechner genommen, uns aber gegen einen BMI-Rechner entschieden, da das schon ein sehr veraltetes Konzept ist.
+
+Auf dieser Grundlage haben wir dann die Harris-Benedict-Formel genauer unter die Lupe genommen und recherchiert, welche Werte sinnvoll sind, ab wann Werte nicht mehr valide sind, etc. 
+
+Bevor wir dann mit Java-Script überhaupt angefangen haben, wurde erstmal der Grundriss, den wir uns vorgestellt haben, grob in HTML und CSS erstellt und ein Deployment-Script geschrieben. 
+
