@@ -12,6 +12,6 @@ Auf dieser Grundlage haben wir dann die Harris-Benedict-Formel genauer unter die
 
 Bevor wir dann mit Java-Script überhaupt angefangen haben, wurde erstmal der Grundriss, den wir uns vorgestellt haben, grob in HTML und CSS erstellt und ein Deployment-Script geschrieben. Danach haben wir unsere User-Stories angelegt und mit Java-Script für den Kalorienrechner angefangen. (...)
 
-Nachdem die Tests nicht so liefen, wie sie sollten, musste der Code für den Kalorienrechner erstmal umgeschrieben werden. Daraufhin haben wir einiges ausgelagert, weshalb die Tests wieder nicht richtig funktionierten. Nach der Vorlesung am 12. Dezember wurden nochmal geklärt, was genau gemacht werden musste, woraufhin der Code noch einmal angepasst wurde, um die Tests beim Kalorienrechner zum laufen zu bringen.
+Nachdem die Tests nicht so liefen, wie sie sollten, musste der Code für den Kalorienrechner erstmal umgeschrieben werden. Daraufhin haben wir die Funktionen ausgelagert, weshalb die Tests wieder nicht richtig funktionierten. Nach der Vorlesung am 12. Dezember wurden nochmal geklärt, was genau gemacht werden musste, woraufhin der Code noch einmal angepasst wurde, um die Tests beim Kalorienrechner zum laufen zu bringen.
 
 .....
