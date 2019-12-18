@@ -33,3 +33,18 @@ Kalorienrechner ist implementiert und funktioniert.
    - PAL-Werte nicht mehr im Markup
       - In harrison.js = Objekt namens PAL anlegen, wo die Einträge dastehen (sitting, dahinter die werte)
       - harris.js = PAL an Window anhängen; String aus html geben lassen und konvertieren lassen
+
+## Sprint #3 | Mi 18.12.19
+
+- Dom Tests, Wasserrechner Tests
+- Fehlermeldung kleiner machen
+- Weniger Schriftarten
+- Herausfinden, wieso Schriftarten Leistung fressen
+- haben globale Variablen rausgenommen
+- inputOhneE.js überarbeitet, disableInvalidKey-Funktion gebaut; Test dafür schreiben
+- einen Bundler bauen --> Browserify oder Webpack, Tests werden leichter, über Require?, Schrittweise umbauen: 1. Schritt: Harris-Formel mit Require einbinden und testen, obs geht, dann Schritt für Schritt umbauen, dass es mit Require arbeitet
+- evtl. Naming anpassen
+- console.logs rausschmeißen und Code aufräumen
+- mind. Berechnungsformeln testen; der Rest nur wenn wir es schaffen
+- zum Background: nicht direkt Style modifizieren, lieber CSS-Klassen machen und zuweisen
+- Bilder nicht über BG, sondern mit Div arbeiten (an die Stelle, wo das Bild hin soll)
