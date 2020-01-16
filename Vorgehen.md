@@ -1,3 +1,6 @@
+
+
+
 ### Anfangsphase
 
 Bevor wir überhaupt das richtige Arbeiten an dem Projekt angefangen haben, haben wir uns zunächst als Gruppe organisiert, um das untereinander besser zu regeln und jedem eine allgemeine Aufgabe zugewiesen. Johannes haben wir als Scrum-Chef gewählt, damit einer das große Ganze im Blick hat. Für das grundlegende Design sind Svenja und Katharina als Zuständige ausgesucht wurden. Um Git und das Deployment des Projekts kümmert sich Lisa, den E-Mail-Verkehr übernimmt Katharina und Andrea pflegt die User-Stories und das Wiki.
@@ -10,7 +13,7 @@ Als erstes haben wir natürlich erstmal besprochen welche Grundfunktionen wir in
 
 Auf dieser Grundlage haben wir dann die Harris-Benedict-Formel genauer unter die Lupe genommen und recherchiert, welche Werte sinnvoll sind, ab wann Werte nicht mehr valide sind, etc. 
 
-Bevor wir dann mit Java-Script überhaupt angefangen haben, wurde erstmal der Grundriss, den wir uns vorgestellt haben, grob in HTML und CSS erstellt und ein Deployment-Script geschrieben. Danach haben wir unsere User-Stories angelegt und mit Java-Script für den Kalorienrechner angefangen.
+Bevor wir dann mit Java-Script überhaupt angefangen haben, wurde erstmal der Grundriss, den wir uns vorgestellt haben, grob in XD erstellt, dann in HTML und CSS umgesetzt und ein Deployment-Script geschrieben. Danach haben wir unsere User-Stories angelegt und mit Java-Script für den Kalorienrechner angefangen.
 
 Nachdem die Tests nicht so liefen, wie sie sollten, musste der Code für den Kalorienrechner erstmal umgeschrieben werden. Daraufhin haben wir die Funktionen ausgelagert, weshalb die Tests wieder nicht richtig funktionierten. Nach der Vorlesung am 12. Dezember wurden nochmal geklärt, was genau gemacht werden musste, woraufhin der Code noch einmal angepasst wurde, um die Tests beim Kalorienrechner zum laufen zu bringen. 
 
