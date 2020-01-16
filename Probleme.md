@@ -11,3 +11,34 @@ Auf der Kalorienrechner-Seite erwies sich auch das einbinden der Illustrationen 
 
 Beim Formular, sowohl beim Kalorien- als auch beim Wasserbedarfsrechner, ist es zum Problem gekommen, dass es zusätzlich zu den Zahlen auch "E" als einen Zahlen-Input sieht und dies mit einer extra Javascript-Datei gelöst werden musste. (Nachtrag ob in einer oder jeweils eine für Kalorienrechner/Wasserbedarfsrechner)....
 
+##Problem: GUI Tests 
+
+###"waterformular" liefert keine Ergebnisse (undefined)
+
+**Herangehensweise:**
+
+1. Testen ob waterformular überhaupt aufgerufen wird 
+
+2. Testen ob Parameter an Funktion übergeben wurden
+
+   ```expect(waterformular.mock.calls [9][0].toEqual(age.value)```
+
+3. Mit console.log das Dokument / teile davon ausgeben
+
+   - age.value + weight.value werden übergeben
+   - scheitern an Ausgabe des Ergebnisses 
+
+**Fehler** 
+
+`Wasserbedarf = document.getElementById(„wasserbedarf“).innerHTML` 
+
+→ **kein .innerHTML**
+
+**Ursache** 
+
+Wir gehen davon aus, dass wir das `.innerHTML` eingefügt haben als wir versucht hatten ein anderes Problem zu lösen. Dabei haben wir vergessen es wieder zu entfernen. 
+
+**Wie hätten wir es früher erkennen können?**
+
+- Vergleich mit dem ursprünglichen Codebeispiel
+- Beim "Experimentieren" den ursprünglichen Code ausklammern, damit man sieht, dass etwas verändert wurde
