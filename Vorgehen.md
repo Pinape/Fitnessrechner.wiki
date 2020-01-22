@@ -17,7 +17,7 @@ Bevor wir dann mit Java-Script überhaupt angefangen haben, wurde erstmal der Gr
 
 Nachdem die Tests nicht so liefen, wie sie sollten, musste der Code für den Kalorienrechner erstmal umgeschrieben werden. Daraufhin haben wir die Funktionen ausgelagert, weshalb die Tests wieder nicht richtig funktionierten. Nach der Vorlesung am 12. Dezember wurden nochmal geklärt, was genau gemacht werden musste, woraufhin der Code noch einmal angepasst wurde, um die Tests beim Kalorienrechner zum laufen zu bringen. 
 
-Auf Grundlage des Wasserrechners wurde dann auch der Wasserrechner angelegt und die Tests dafür geschrieben. Bis auf einen Test funktionierten hier alle. 
+Auf Grundlage des Kalorienrechners wurde dann auch der Wasserrechner angelegt und die Tests dafür geschrieben. Bis auf einen Test funktionierten hier alle. 
 
 Nachdem die Funktionen nun alle an sich richtig funktionierten, machten wir uns daran, das Design zu verbessern. Dafür wurden Illustrationen für die Startseite (ein Apfel für den Kalorienrechner und Wasserflaschen für den Wasserbedarfsrechner) und die Aktivitätslevel (für jedes Geschlecht und Level jeweils eine Illustration) im Dropdownmenü des Kalorienrechners. Die Bilder der Startseite wurden via Javascript eingefügt, die Bilder für die Aktivitätslevel ebenfalls über eine Javascript-Funktion, die die Source der Bilder im HTML-Code je nach Auswahl austauscht. 
 
