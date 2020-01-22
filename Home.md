@@ -1,3 +1,6 @@
+# Welcome to the Fitnessrechner wiki!
+
+
 ## Planung des Projekts --> Grundlegendes, Status, etc...
 
 **URL:** http://git.lisa-okezie.de/
