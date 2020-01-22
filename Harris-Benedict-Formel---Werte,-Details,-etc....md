@@ -1,7 +1,7 @@
 ### Geeignet für Personen mit diesen Mindestwerten: 
 
 **Alter:** 16
-**Größe:** 120 cm
+**Größe:** 140 cm
 **Gewicht:** 35 kg
 
 Bis zu einem Alter von 90 Jahren ist die Formel validiert, danach sind die Werte nicht mehr akkurat.
