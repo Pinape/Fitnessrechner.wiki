@@ -1,6 +1,3 @@
-
-
-
 ### Anfangsphase
 
 Bevor wir überhaupt das richtige Arbeiten an dem Projekt angefangen haben, haben wir uns zunächst als Gruppe organisiert, um das untereinander besser zu regeln und jedem eine allgemeine Aufgabe zugewiesen. Johannes haben wir als Scrum-Chef gewählt, damit einer das große Ganze im Blick hat. Für das grundlegende Design sind Svenja und Katharina als Zuständige ausgesucht wurden. Um Git und das Deployment des Projekts kümmert sich Lisa, den E-Mail-Verkehr übernimmt Katharina und Andrea pflegt die User-Stories und das Wiki.
