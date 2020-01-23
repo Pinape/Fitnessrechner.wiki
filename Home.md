@@ -24,7 +24,15 @@ Seite ist gestaltet, Dateien deployed und auf der Seite sichtbar.
 Kalorienrechner ist implementiert und funktioniert.
 Design ist fertig und Illustrationen ebenfalls eingefügt. Die wichtigsten Grundfunktionen sind alle erfolgreich getestet und Webpacks sind implementiert. Projekt ist fertig.
 
-## Frameworks
-
+## Frameworks:
+keine, purer JavaScript
 **Testumgebung:** Jest
 **Bundler: **Webpack
+
+## Quellen:
+**Formeln**
+**Harris-Benetict-Formel:** https://www.sportunterricht.ch/Theorie/Energie/energie.php 
+**Wasserformel:** https://wasserhelden.net/ratgeber/gesundheit/fluessigkeitsbedarf-berechnen/ 
+
+**Icons**
+www.flaticon.de
