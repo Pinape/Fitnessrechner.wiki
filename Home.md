@@ -8,12 +8,15 @@
 
 **Besprechungen:** 2-3 mal wöchentlich (telefonieren oder persönlich)
 
-**Allgemeine Aufgabenverteilung (Nicht wer programmiert hat und wer nicht)**
+**Allgemeine Aufgabenverteilung**
 * _Design:_ Svenja + (Katharina)
 * _Git + Deployment:_ Lisa
 * _GitHub User-Stories / Wiki pflegen:_ Andrea
 * _Kommunikation - E-mail-Verkehr:_ Katharina
 * _Scrum-Chef:_ Johannes
+
+**Programmieren**
+Jeder, es hat nie einer alleine programmiert, sondern wir haben immer Peer Programming gemacht.
 
 ## Status
 
