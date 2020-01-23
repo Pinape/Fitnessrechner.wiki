@@ -15,8 +15,8 @@
 * _Kommunikation - E-mail-Verkehr:_ Katharina
 * _Scrum-Chef:_ Johannes
 
-**Programmieren**
-Jeder, es hat nie einer alleine programmiert, sondern wir haben immer Peer Programming gemacht.
+## Programmieren
+Jeder, es hat nie einer alleine programmiert, sondern wir haben immer Pair Programming gemacht.
 
 ## Status
 
@@ -26,5 +26,5 @@ Design ist fertig und Illustrationen ebenfalls eingefügt. Die wichtigsten Grund
 
 ## Frameworks
 
-Testumgebung: Jest
-Bundler: Webpack
+**Testumgebung:** Jest
+**Bundler: **Webpack
