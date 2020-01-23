@@ -23,3 +23,8 @@ Jeder, es hat nie einer alleine programmiert, sondern wir haben immer Peer Progr
 Seite ist gestaltet, Dateien deployed und auf der Seite sichtbar.
 Kalorienrechner ist implementiert und funktioniert.
 Design ist fertig und Illustrationen ebenfalls eingefügt. Die wichtigsten Grundfunktionen sind alle erfolgreich getestet und Webpacks sind implementiert. Projekt ist fertig.
+
+## Frameworks
+
+Testumgebung: Jest
+Bundler: Webpack
