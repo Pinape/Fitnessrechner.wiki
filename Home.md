@@ -24,10 +24,13 @@ Seite ist gestaltet, Dateien deployed und auf der Seite sichtbar.
 Kalorienrechner ist implementiert und funktioniert.
 Design ist fertig und Illustrationen ebenfalls eingefügt. Die wichtigsten Grundfunktionen sind alle erfolgreich getestet und Webpacks sind implementiert. Projekt ist fertig.
 
-## Frameworks:
-keine, purer JavaScript
-**Testumgebung:** Jest
-**Bundler: **Webpack
+## Verwendete Techniken:
+* Vanilla JavaScript
+* HTML
+* CSS
+* Jest
+* Webpack
+* Programmierumgebung: Visual Studio Code
 
 ## Quellen:
 **Formeln**
