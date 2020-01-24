@@ -29,8 +29,8 @@ Design ist fertig und Illustrationen ebenfalls eingefügt. Die wichtigsten Grund
 * HTML
 * CSS
 * Jest
-* Webpack
-* Programmierumgebung: Visual Studio Code
+* **Bundler:** Webpack
+* **Programmierumgebung:** Visual Studio Code
 
 ## Quellen:
 **Formeln**
