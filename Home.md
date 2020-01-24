@@ -28,7 +28,7 @@ Design ist fertig und Illustrationen ebenfalls eingefügt. Die wichtigsten Grund
 * Vanilla JavaScript
 * HTML
 * CSS
-* Jest
+* **Testing:** Jest
 * **Bundler:** Webpack
 * **Programmierumgebung:** Visual Studio Code
 
